@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #6366F1;
+  --color-primary-hover: #4F46E5;
+  --color-secondary: #20970B;
+  --color-neutral: #9C9C9C;
+  --color-background: #FAFAFA;
+  --color-surface: #FFFFFF;
+  --color-text-primary: #0A0A0A;
+  --color-text-secondary: #6B6B6B;
+  --color-border: #E8E8EC;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+
+  --font-display: "General Sans", sans-serif;
+  --font-body: var(--font-body), sans-serif;
+  --font-code: var(--font-code), monospace;
+
+  /* Custom text sizes based on prompt */
+  --text-display: 72px;
+  --text-headline: 60px;
+  --text-section: 32px;
+  --text-subhead: 24px;
+  --text-body-size: 15px;
+  --text-small: 13px;
+  --text-caption: 12px;
+  --text-overline: 11px;
+
+  /* Custom border radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  /* Custom shadows */
+  --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.08);
+  --shadow-primary-btn: 0 4px 12px rgba(99, 102, 241, 0.35);
+  --shadow-focus: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+@layer base {
+  :root {
+    --background: var(--color-background);
+    --foreground: var(--color-text-primary);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body);
+  }
+}
+
+/* Remove all focus outlines from recharts chart elements */
+.recharts-wrapper,
+.recharts-wrapper:focus,
+.recharts-wrapper *,
+.recharts-wrapper *:focus,
+.recharts-surface,
+.recharts-surface:focus,
+.recharts-layer,
+.recharts-layer:focus,
+.recharts-cartesian-axis,
+.recharts-cartesian-axis:focus,
+.recharts-bar,
+.recharts-bar:focus,
+svg.recharts-surface,
+svg.recharts-surface:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
